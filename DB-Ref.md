@@ -1,3 +1,4 @@
+```
 library(DBI)
 library(odbc)
 
@@ -20,3 +21,4 @@ DBI::dbListTables(con)
 dbCreateTable(con, "experiments", exp)
 dbCreateTable(con, "imageMetrics", metrics)
 dbCreateTable(con, "sensorsReadings", sensors)
+```
