@@ -4,7 +4,7 @@ Long way to get RPi ip address.
 
 ```
 ip a 
-looks for wlp and get ip addr & look up cidr address lookup 
+#looks for wlp and get ip addr & look up cidr address lookup 
 sudo nmap -sP {ip-addr-network}/{bits}
 ssh pi@{ip-address} 
 ```
