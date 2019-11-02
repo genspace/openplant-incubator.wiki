@@ -1,3 +1,5 @@
+## Growth Detection Process Algorithm
+
 # Motivation
 
 To automate detection of growth and change in growth in the incubator, an algorithm for determining the amount of growth in an image has been created.
