@@ -52,5 +52,10 @@ To do the detection, we iterate over the coordinates of each strong edge (x, y) 
 
 In order to select which circles are good enough, we use a threshold (at least 40% of the pixels of a circle must be detected) and we exlude cirlces that are too close to eachother.
 
+![f1]
 
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=E=mc^2
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
 
