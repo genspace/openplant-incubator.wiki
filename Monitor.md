@@ -85,8 +85,7 @@ In order to select which circles are good enough, we use a threshold (at least 4
 ![f2]
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\begin{align*}
-K_x=\begin{bmatrix}
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=K_x=\begin{bmatrix}
 -1 & 0 & 1\\
 -2 & 0 & 2\\
 -1 & 0 & 1
@@ -96,7 +95,7 @@ K_y=\begin{bmatrix}
 0 & 0 & 0\\
 1 & 2 & 1
 \end{bmatrix}
-\end{align*}
+
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=E=mc^2
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
 
