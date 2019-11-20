@@ -5,3 +5,5 @@ Infrared camera: https://www.kickstarter.com/projects/publiclab/infragram-the-in
 https://stackoverflow.com/questions/43167867/color-percentage-in-image-python-opencv-using-histogram
 
 https://www.youtube.com/watch?v=qOKpWU8vvM8
+
+crop health: label where the plant discoloration occurs.
